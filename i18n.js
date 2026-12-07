@@ -30,6 +30,9 @@
       'footer.upcoming': 'Prossime date',
       'footer.privacy':  'Privacy policy',
       'footer.rights':   '© HardKoro — Tutti i diritti riservati.',
+      'footer.follow':   'Seguici',
+      'footer.wa':       'Canale WhatsApp',
+      'footer.wa.sub':   'Nuove date',
 
       /* ── PRIVACY PAGE ── */
       'privacy.back':    '← Torna alla home',
@@ -69,7 +72,8 @@
       'events.empty':          'Ci stiamo scaldando la voce.<br>Nuove date in arrivo.',
       'events.error':          'Impossibile caricare le date. Riprova più tardi.',
       'events.social.title':   'Prossima sessione? Seguici e ricevi gli alerts.',
-      'events.social.sub':     '',
+      'events.social.sub':     'Nuove date sul nostro canale WhatsApp.',
+      'events.social.wa':      'Unisciti al canale WhatsApp',
 
       /* ─────────── ABOUT ─────────── */
       'about.hero':            'Polifonia in formato pop-up.',
@@ -157,6 +161,9 @@
       'footer.upcoming': 'Upcoming dates',
       'footer.privacy':  'Privacy policy',
       'footer.rights':   '© HardKoro — All rights reserved.',
+      'footer.follow':   'Follow us',
+      'footer.wa':       'WhatsApp Channel',
+      'footer.wa.sub':   'New dates',
 
       /* ── PRIVACY PAGE ── */
       'privacy.back':    '← Back to home',
@@ -196,7 +203,8 @@
       'events.empty':          'We\'re warming up.<br>New dates coming soon.',
       'events.error':          'Could not load dates. Please try again later.',
       'events.social.title':   'Next session? Follow us to get alerts.',
-      'events.social.sub':     '',
+      'events.social.sub':     'New dates on our WhatsApp Channel.',
+      'events.social.wa':      'Join our WhatsApp Channel',
 
       /* ─────────── ABOUT ─────────── */
       'about.hero':            'Singing together, no strings attached.',
