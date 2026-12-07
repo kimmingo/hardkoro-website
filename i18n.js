@@ -26,7 +26,7 @@
       'nav.singbuilding': 'Per le aziende',
 
       /* ── FOOTER (shared) ── */
-      'footer.tagline':  'Nessuna prova.<br>Nessun pubblico.<br>Chi c\'è, è lì per cantare.<br>Ti presenti. Il Maestro ti guida. Tu canti.',
+      'footer.tagline':  'Nessuna prova.<br>Nessun pubblico.<br>Chi c\'è, è lì per cantare.<br>Ti presenti. Un* maestr* ti guida. Tu canti.',
       'footer.upcoming': 'Prossime date',
       'footer.privacy':  'Privacy policy',
       'footer.rights':   '© HardKoro — Tutti i diritti riservati.',
@@ -58,7 +58,7 @@
       /* ─────────── INDEX ─────────── */
       'index.hero.headline':   'Nessuna prova.<br>Nessun pubblico.<br>Chi c\'è, è lì per cantare.',
       'index.hero.cta':        'Prossime date →',
-      'index.s2.title':        'Ti presenti.<br>Il Maestro ti guida.<br>Tu canti.',
+      'index.s2.title':        'Ti presenti.<br>Un* maestr* ti guida.<br>Tu canti.',
       'index.s2.body':         'HardKoro trasforma una sala piena di sconosciuti in un coro polifonico. Nessuna selezione, nessun impegno fisso. Insegniamo ogni canzone da zero, quindi non serve grande esperienza, basta essere un minimo intonati. Se siamo in tanti suona meglio, porta un amico (o due o cinque).',
       'index.s3.title':        'Vieni a cantare',
       'index.s3.col-date':     'Data',
@@ -68,7 +68,7 @@
       'events.loading':        'Caricamento date…',
       'events.empty':          'Ci stiamo scaldando la voce.<br>Nuove date in arrivo.',
       'events.error':          'Impossibile caricare le date. Riprova più tardi.',
-      'events.social.title':   'Seguici. Ti diciamo noi quando si canta.',
+      'events.social.title':   'Prossima sessione? Seguici e ricevi gli alerts.',
       'events.social.sub':     '',
 
       /* ─────────── ABOUT ─────────── */
@@ -97,7 +97,7 @@
       'sb.hero.headline':      'Porta vibrazioni positive al lavoro con SingBuilding®',
       'sb.hero.sub':           'Nessuna prova, nessuna esperienza richiesta.',
       'sb.storia.headline':    'La polifonia è il più antico strumento di team building che l\'umanità conosca.',
-      'sb.storia.body':        'Da milioni di anni, gli esseri umani usano il canto corale per sintonizzarsi, creare fiducia e abbattere le gerarchie. Prima dei meeting, prima delle slide, prima delle feste aziendali con trenino finale — c\'era la polifonia. La scienza moderna conferma ciò che i nostri antenati sapevano istintivamente.',
+      'sb.storia.body':        'Da milioni di anni, gli esseri umani usano il canto corale per sintonizzarsi, creare fiducia e abbattere barriere. Prima dei retreat, delle conferenze, prima delle feste aziendali con trenino finale, c\'era la polifonia. La scienza moderna conferma ciò che i nostri antenati sapevano istintivamente: cantare in gruppo sprigiona endorfine e buone vibrazioni.',
       'sb.storia.quote':       '"Un mega-meccanismo per creare legami: perché cantare insieme ci fa bene."',
       'sb.card.end.title':     'Endorfine',
       'sb.card.end.body':      'rilasciate durante il canto collettivo, riducendo lo stress e migliorando l\'umore già dopo 60 minuti',
@@ -153,7 +153,7 @@
       'nav.singbuilding': 'For businesses',
 
       /* ── FOOTER (shared) ── */
-      'footer.tagline':  'No rehearsal.<br>No audience.<br>Everyone here is here to sing.<br>You show up. The Maestro leads. You sing.',
+      'footer.tagline':  'No rehearsal.<br>No audience.<br>Everyone here is here to sing.<br>You show up. A conductor leads you. You sing.',
       'footer.upcoming': 'Upcoming dates',
       'footer.privacy':  'Privacy policy',
       'footer.rights':   '© HardKoro — All rights reserved.',
@@ -185,7 +185,7 @@
       /* ─────────── INDEX ─────────── */
       'index.hero.headline':   'No rehearsal.<br>No audience.<br>Everyone here is here to sing.',
       'index.hero.cta':        'Upcoming dates →',
-      'index.s2.title':        'No rehearsal.<br>No audience.<br>Everyone here is here to sing.',
+      'index.s2.title':        'You show up.<br>A conductor leads you.<br>You sing.',
       'index.s2.body':         'HardKoro turns a room full of strangers into a spontaneous choir. No auditions, no fixed commitment. We teach every song from scratch — no experience needed. Come as you are (maybe with a friend, or five).',
       'index.s3.title':        'Come and sing',
       'index.s3.col-date':     'Date',
@@ -195,7 +195,7 @@
       'events.loading':        'Loading dates…',
       'events.empty':          'We\'re warming up.<br>New dates coming soon.',
       'events.error':          'Could not load dates. Please try again later.',
-      'events.social.title':   'Follow us. We\'ll let you know when it\'s time to sing.',
+      'events.social.title':   'Next session? Follow us to get alerts.',
       'events.social.sub':     '',
 
       /* ─────────── ABOUT ─────────── */
@@ -224,7 +224,7 @@
       'sb.hero.headline':      'SingBuilding turns your organisation into a spontaneous, unstoppable choir.',
       'sb.hero.sub':           'No rehearsals, no experience required.',
       'sb.storia.headline':    'Collective singing is the oldest cohesion tool humanity has ever known.',
-      'sb.storia.body':        'For millions of years, humans have used song to synchronise, build trust, and break down hierarchies. Before meetings, before slides, before line dances — there was the voice. Modern science has simply confirmed what our ancestors knew instinctively.',
+      'sb.storia.body':        'For millions of years, humans have used song to synchronise, build trust, and break down barriers. Before retreats, before conferences, before company parties ending in a conga line, there was the voice. Modern science confirms what our ancestors knew instinctively: singing together releases endorphins and good vibrations.',
       'sb.storia.quote':       '"A mega-mechanism for social bonding: why singing together is good for us."',
       'sb.card.end.title':     'Endorphins',
       'sb.card.end.body':      'released during collective singing, reducing stress and lifting mood within 60 minutes',
