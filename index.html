@@ -831,21 +831,6 @@ footer {
   .footer-follow .social-name { font-size: 0.95rem; font-weight: 700; }
   .footer-follow .social-handle { display: block; }
 }
-
-/* ── HOME FOLLOW BLOCK: labelled buttons, WhatsApp first (Dec 2026) ── */
-.events-social { gap: 0.6rem; }
-.events-social-sub { display: block; font-size: 0.95rem; line-height: 1.5; color: rgba(255,255,255,0.75); margin-bottom: 1rem; }
-.events-social-sub:empty { display: none; }
-.events-social-icons { flex-wrap: wrap; gap: 0.75rem; }
-.events-social-icons a.events-social-btn { width: auto; height: 58px; gap: 0.75rem; padding: 0 1.4rem 0 0.8rem; border: 1px solid rgba(255,255,255,0.45); border-radius: 4px; color: #ffffff; font-size: 0.95rem; font-weight: 500; text-decoration: none; }
-.events-social-icons a.events-social-btn:hover { opacity: 1; border-color: #ffffff; }
-.events-social-icons a.events-social-btn--primary { background: #ffffff; border-color: #ffffff; color: #262626; font-weight: 700; }
-.events-social-icons svg.events-social-svg { width: 34px; height: 34px; }
-@media (max-width: 639px) {
-  .events-social-icons { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; }
-  .events-social-icons a.events-social-btn { justify-content: center; padding: 0 0.75rem; }
-  .events-social-icons a.events-social-btn--primary { grid-column: 1 / -1; }
-}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -925,19 +910,10 @@ footer {
   <!-- ── SOCIAL FOLLOW (always visible) ── -->
   <div class="events-social">
     <div class="events-social-title" data-i18n="events.social.title">Follow us. We'll let you know when it's time to sing.</div>
-    <div class="events-social-sub" data-i18n="events.social.sub">New dates on our WhatsApp Channel.</div>
     <div class="events-social-icons">
 
-      <a class="events-social-btn events-social-btn--primary" href="https://whatsapp.com/channel/0029Vb5nnWvFHWpv52Ug8k19" target="_blank" rel="noopener noreferrer" data-hk-track="social_click" data-hk-platform="whatsapp" data-hk-location="date_section">
-        <svg class="events-social-svg" viewBox="0 0 24 24" aria-hidden="true">
-            <rect x="1" y="1" width="22" height="22" rx="6" fill="#25D366"/>
-            <path d="M12 5a7 7 0 0 0-6 10.6L5 19l3.5-.9A7 7 0 1 0 12 5z" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
-            <path d="M14.9 13.3c-.2-.1-1-.5-1.1-.5-.2-.1-.3-.1-.4.1l-.5.6c-.1.1-.2.1-.4 0-.2-.1-.7-.3-1.3-.8-.5-.4-.8-.9-.9-1.1-.1-.2 0-.3.1-.4l.3-.3.1-.3v-.3l-.5-1.2c-.1-.3-.3-.3-.4-.3h-.3c-.1 0-.3.1-.4.2-.2.2-.6.6-.6 1.4s.6 1.6.7 1.7c.1.1 1.2 1.8 2.8 2.4.4.2.7.3 1 .3.4.1.8.1 1 0 .3 0 1-.4 1.1-.8.1-.4.1-.7.1-.8l-.3-.2z" fill="#fff"/>
-          </svg>
-        <span data-i18n="events.social.wa">Join our WhatsApp Channel</span>
-      </a>
-
-      <a class="events-social-btn" href="https://www.instagram.com/hardkoro_?igsh=MWRheGNia2l3YzAxbw==" target="_blank" rel="noopener noreferrer" data-hk-track="social_click" data-hk-platform="instagram" data-hk-location="date_section">
+      <!-- Instagram -->
+      <a href="https://www.instagram.com/hardkoro_?igsh=MWRheGNia2l3YzAxbw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram" data-hk-track="social_click" data-hk-platform="instagram" data-hk-location="date_section">
         <svg class="events-social-svg" viewBox="0 0 24 24" aria-hidden="true">
             <defs><radialGradient id="ig-grad" cx="30%" cy="107%" r="150%"><stop offset="0%" stop-color="#fdf497"/><stop offset="10%" stop-color="#fdf497"/><stop offset="50%" stop-color="#fd5949"/><stop offset="68%" stop-color="#d6249f"/><stop offset="100%" stop-color="#285AEB"/></radialGradient></defs>
             <rect x="1" y="1" width="22" height="22" rx="6" fill="url(#ig-grad)"/>
@@ -945,15 +921,23 @@ footer {
             <circle cx="12" cy="12" r="2.9" fill="none" stroke="#fff" stroke-width="1.6"/>
             <circle cx="15.5" cy="8.5" r="0.85" fill="#fff"/>
           </svg>
-        <span>Instagram</span>
       </a>
 
-      <a class="events-social-btn" href="https://www.youtube.com/@hardcoro_" target="_blank" rel="noopener noreferrer" data-hk-track="social_click" data-hk-platform="youtube" data-hk-location="date_section">
+      <!-- WhatsApp -->
+      <a href="https://whatsapp.com/channel/0029Vb5nnWvFHWpv52Ug8k19" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Channel" data-hk-track="social_click" data-hk-platform="whatsapp" data-hk-location="date_section">
+        <svg class="events-social-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="1" y="1" width="22" height="22" rx="6" fill="#25D366"/>
+            <path d="M12 5a7 7 0 0 0-6 10.6L5 19l3.5-.9A7 7 0 1 0 12 5z" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M14.9 13.3c-.2-.1-1-.5-1.1-.5-.2-.1-.3-.1-.4.1l-.5.6c-.1.1-.2.1-.4 0-.2-.1-.7-.3-1.3-.8-.5-.4-.8-.9-.9-1.1-.1-.2 0-.3.1-.4l.3-.3.1-.3v-.3l-.5-1.2c-.1-.3-.3-.3-.4-.3h-.3c-.1 0-.3.1-.4.2-.2.2-.6.6-.6 1.4s.6 1.6.7 1.7c.1.1 1.2 1.8 2.8 2.4.4.2.7.3 1 .3.4.1.8.1 1 0 .3 0 1-.4 1.1-.8.1-.4.1-.7.1-.8l-.3-.2z" fill="#fff"/>
+          </svg>
+      </a>
+
+      <!-- YouTube -->
+      <a href="https://www.youtube.com/@hardcoro_" target="_blank" rel="noopener noreferrer" aria-label="YouTube" data-hk-track="social_click" data-hk-platform="youtube" data-hk-location="date_section">
         <svg class="events-social-svg" viewBox="0 0 24 24" aria-hidden="true">
             <rect x="1" y="1" width="22" height="22" rx="6" fill="#FF0000"/>
             <path d="M10 8.3v7.4l6-3.7z" fill="#fff"/>
           </svg>
-        <span>YouTube</span>
       </a>
 
     </div>

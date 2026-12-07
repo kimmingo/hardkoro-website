@@ -72,8 +72,7 @@
       'events.empty':          'Ci stiamo scaldando la voce.<br>Nuove date in arrivo.',
       'events.error':          'Impossibile caricare le date. Riprova più tardi.',
       'events.social.title':   'Prossima sessione? Seguici e ricevi gli alerts.',
-      'events.social.sub':     'Nuove date sul nostro canale WhatsApp.',
-      'events.social.wa':      'Unisciti al canale WhatsApp',
+      'events.social.sub':     '',
 
       /* ─────────── ABOUT ─────────── */
       'about.hero':            'Polifonia in formato pop-up.',
@@ -203,8 +202,7 @@
       'events.empty':          'We\'re warming up.<br>New dates coming soon.',
       'events.error':          'Could not load dates. Please try again later.',
       'events.social.title':   'Next session? Follow us to get alerts.',
-      'events.social.sub':     'New dates on our WhatsApp Channel.',
-      'events.social.wa':      'Join our WhatsApp Channel',
+      'events.social.sub':     '',
 
       /* ─────────── ABOUT ─────────── */
       'about.hero':            'Singing together, no strings attached.',
